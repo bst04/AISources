@@ -68,6 +68,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Seedance AI Video Generator](https://www.seeddance.io/) | Function: Browser-based AI video generator with Seedance 2.5, Kling, Veo and Wan models for text-to-video and image-to-video. Advantage: The first clip is free with no login; paid plans add watermark-free exports and commercial use. |
 | [CreatorSkills](https://creatorskills.co)        | Function: Marketplace of downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Advantage: Works with Claude and ChatGPT to give creators ready-made, expert-crafted prompts. |
 | [WarmQuant](https://warmquant.com/) | Function: AI English drafting from notes or text with writing angles and author and reader personas. Advantage: Users can edit and save generated drafts for later revision. |
+| [Tweenery](https://tweenery.com/) | Function: AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Advantage: Writes the hook and every slide and designs them; free plan to start. |
 
 
 #### 4 [↑](#-content) Data Analysis  
