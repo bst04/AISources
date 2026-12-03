@@ -95,6 +95,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Autodraw](https://www.autodraw.com/)         | Function: AI-enhanced drawing tool that turns rough sketches into professional graphics. Advantage: Perfect for quick, polished designs without professional skills.       |
 | [Khroma](https://khroma.co/)                  | Function: AI tool for generating personalized color palettes for design projects. Advantage: Helps designers choose color schemes based on preferences and trends.         |
 | [Remove.bg](https://www.remove.bg/)           | Function: AI-powered background removal for images. Advantage: Simple and fast, suitable for e-commerce, social media, and design purposes.                              |
+| [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Function: Free native desktop interface design tool built in Rust that opens and saves .fig files on your own disk, with a local MCP server so your own coding agent (Claude Code, Codex, Gemini CLI) can inspect and edit the open file. Advantage: No account and nothing sold; source-available under PolyForm Shield. |
 
 
 #### 6 [↑](#-content) Education  
