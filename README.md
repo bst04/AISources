@@ -119,4 +119,5 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Zapier AI](https://zapier.com/)               | Function: Workflow automation with AI to connect apps and streamline processes. Advantage: Saves time by automating repetitive tasks across various platforms.       |
 | [Motion](https://www.usemotion.com/)           | Function: AI-powered scheduling and task management tool. Advantage: Automatically prioritizes tasks and meetings based on your goals and deadlines.                |
 | [Superhuman](https://superhuman.com/)          | Function: AI-enhanced email client for faster communication. Advantage: Focused on productivity and email organization.                                             |
+| [MimikFlow](https://mimikflow.com/)            | Function: AI SDR that finds hot B2B leads (buying signals, post engagers, profile visitors) and follows them up on LinkedIn, email and WhatsApp. Advantage: An AI setter answers replies and books meetings, so prospecting runs without manual follow-up. |
 
