@@ -83,7 +83,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Tableau AI](https://www.tableau.com/)         | Function: Enhances Tableau’s visualization platform with AI for data analysis and prediction. Advantage: Seamlessly integrates with existing Tableau workflows.              |
 | [MonkeyLearn](https://monkeylearn.com/)        | Function: Text analysis and data visualization using AI. Advantage: Ideal for sentiment analysis, keyword extraction, and custom data classification.                        |
 | [Pulse](https://pulsecorp.co)                  | Function: AI-moderated market research platform where an AI moderator runs customer interviews. Advantage: Interviews run by voice, video, text chat, phone call and WhatsApp without a human moderator. |
-| [Pipeyield](https://pipeyield.com/claude)      | Function: AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. Advantage: You choose which suggested negative keywords to add in Google Ads. |
+| [Pipeyield](https://pipeyield.com/claude?utm_source=directory&utm_content=bst04)      | Function: AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. Advantage: You choose which suggested negative keywords to add in Google Ads. |
 
 
 #### 5 [↑](#-content) Design  
