@@ -70,6 +70,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [CreatorSkills](https://creatorskills.co)        | Function: Marketplace of downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Advantage: Works with Claude and ChatGPT to give creators ready-made, expert-crafted prompts. |
 | [WarmQuant](https://warmquant.com/) | Function: AI English drafting from notes or text with writing angles and author and reader personas. Advantage: Users can edit and save generated drafts for later revision. |
 | [Wavegrain](https://wavegrain.com/) | Function: Curated TikTok slideshows and Instagram carousels for your brand on autopilot, written and designed from your brand and your photos. Advantage: Schedules and posts them for you, and AI agents can use it through an MCP server. |
+| [Kleo AI](https://kleooai.com/) | Function: Chat-based AI studio that makes videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music. Advantage: Shows the exact credit price before each generation; packs from EUR 5 with no subscription, and it also works inside Claude and ChatGPT as an MCP server. |
 
 
 #### 4 [↑](#-content) Data Analysis  
