@@ -37,6 +37,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [PolyCoder](https://github.com/VHellendoorn/Code-LMs) | Function: Open-source AI model trained on diverse programming languages. Advantage: Provides transparency and flexibility for developers wanting alternatives to proprietary models.                                   |
 | [DeepCode](https://www.deepcode.ai/)                  | Function: AI code review tool that finds bugs and optimizes performance. Advantage: Focuses on improving code quality and collaboration efficiency in teams.                                                           |
 | [Agent QA](https://github.com/vostride/agent-qa)      | Function: Authors and runs natural-language web and mobile regression tests. Advantage: Its CLI, MCP server, persistent test memory, and reviewable evidence help teams maintain application flows as interfaces change. Source-available under FSL-1.1-ALv2. |
+| [Sandscale](https://sandscale.dev/)                   | Function: Hosted Firecracker microVM sandboxes where AI coding agents run code, builds and tests, reachable over a remote MCP server, CLI or SDK. Advantage: Keeps agent runs off your machine, with policy controls and an audit log. |
 
 
 #### 2 [↑](#-content) Cybersecurity  
@@ -65,9 +66,10 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Pictory](https://pictory.ai/)                   | Function: Converts text-based content into engaging videos. Advantage: Automates video creation, perfect for content marketers and educators.                                     |
 | [videos.social](https://videos.social/?utm_source=aisources&utm_medium=directory&utm_campaign=listing-wave-d) | Function: Turns blogs, PDFs, and prompts into editable faceless videos. Advantage: 1 free render to start; packs from $10; 1 credit = 1 render. |
 | [Runway ML](https://runwayml.com/)               | Function: AI for creative projects, including video editing, image generation, and background removal. Advantage: Accessible for artists and creators with minimal tech skills.   |
+| [Seedance AI Video Generator](https://www.seeddance.io/) | Function: Browser-based AI video generator with Seedance 2.5, Kling, Veo and Wan models for text-to-video and image-to-video. Advantage: The first clip is free with no login; paid plans add watermark-free exports and commercial use. |
 | [CreatorSkills](https://creatorskills.co)        | Function: Marketplace of downloadable AI skills for content creators covering YouTube scripting, sponsorship analysis, and audience growth. Advantage: Works with Claude and ChatGPT to give creators ready-made, expert-crafted prompts. |
 | [WarmQuant](https://warmquant.com/) | Function: AI English drafting from notes or text with writing angles and author and reader personas. Advantage: Users can edit and save generated drafts for later revision. |
-| [GetYouTubeTranscript](https://getyoutubetranscript.com/) | Function: Gets the transcript of any YouTube video, with AI summaries, translation and chat. Advantage: Turns videos into text you can quote, repurpose or study, in any caption language. |
+| [Wavegrain](https://wavegrain.com/) | Function: Curated TikTok slideshows and Instagram carousels for your brand on autopilot, written and designed from your brand and your photos. Advantage: Schedules and posts them for you, and AI agents can use it through an MCP server. |
 
 
 #### 4 [↑](#-content) Data Analysis  
