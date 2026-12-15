@@ -107,6 +107,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Duolingo Max](https://www.duolingo.com/)         | Function: AI-powered language learning tool with personalized feedback and conversational practice. Advantage: Immersive language practice in a gamified environment.               |
 | [Quizlet](https://quizlet.com/)                   | Function: AI-driven study tool for creating and using flashcards, quizzes, and learning games. Advantage: Adaptive learning helps students focus on their weak points.             |
 | [Brainly](https://www.brainly.com/)               | Function: AI-powered educational community for solving academic questions. Advantage: Provides quick answers with detailed explanations to help students understand the material.   |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Function: Evidence-based medical & nutrition reference library (8 live web languages, 15-language GitHub directory) with 16 browser-private clinical calculators, 5 SKILL.md agent skills, and a zero-auth Remote MCP server. Advantage: Free CC BY 4.0 clinical knowledge and tools testable via Streamable HTTP MCP with no API key or signup. |
 
 
 #### 7 [↑](#-content) Productivity  
