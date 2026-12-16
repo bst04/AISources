@@ -83,6 +83,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Tableau AI](https://www.tableau.com/)         | Function: Enhances Tableau’s visualization platform with AI for data analysis and prediction. Advantage: Seamlessly integrates with existing Tableau workflows.              |
 | [MonkeyLearn](https://monkeylearn.com/)        | Function: Text analysis and data visualization using AI. Advantage: Ideal for sentiment analysis, keyword extraction, and custom data classification.                        |
 | [Pulse](https://pulsecorp.co)                  | Function: AI-moderated market research platform where an AI moderator runs customer interviews. Advantage: Interviews run by voice, video, text chat, phone call and WhatsApp without a human moderator. |
+| [AutoCat](https://autocatsol.com/) | Function: Browser-based Solana AI toolkit with 176 tools: 30 Telegram bot commands and 152 browser workbenches for token, wallet and market research, plus a $10,000 virtual USDC paper trading arena on live BTC, SOL and $AUTOCAT prices. Advantage: Runs in the browser tab or Telegram chat without a wallet connection, and the arena lets you test a trading thesis without risking funds. |
 
 
 #### 5 [↑](#-content) Design  
