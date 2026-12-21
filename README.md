@@ -83,6 +83,7 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Tableau AI](https://www.tableau.com/)         | Function: Enhances Tableau’s visualization platform with AI for data analysis and prediction. Advantage: Seamlessly integrates with existing Tableau workflows.              |
 | [MonkeyLearn](https://monkeylearn.com/)        | Function: Text analysis and data visualization using AI. Advantage: Ideal for sentiment analysis, keyword extraction, and custom data classification.                        |
 | [Pulse](https://pulsecorp.co)                  | Function: AI-moderated market research platform where an AI moderator runs customer interviews. Advantage: Interviews run by voice, video, text chat, phone call and WhatsApp without a human moderator. |
+| [A7s Analytics (A7s.ai)](https://a7s.ai/)      | Function: Privacy-first web and AI-traffic analytics with a lightweight (<2 KB) script, AI crawler/GEO visibility, Search Console insights, and a remote MCP server. Advantage: Free tier covers up to 5 sites and 100K human pageviews/month with no credit card; paid plans add native Stripe, Creem, Waffo, and Dodo Payments revenue attribution. |
 
 
 #### 5 [↑](#-content) Design  
