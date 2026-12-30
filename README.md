@@ -119,6 +119,4 @@ Welcome to the **AISources**! This project serves as a central hub for a wide ra
 | [Zapier AI](https://zapier.com/)               | Function: Workflow automation with AI to connect apps and streamline processes. Advantage: Saves time by automating repetitive tasks across various platforms.       |
 | [Motion](https://www.usemotion.com/)           | Function: AI-powered scheduling and task management tool. Advantage: Automatically prioritizes tasks and meetings based on your goals and deadlines.                |
 | [Superhuman](https://superhuman.com/)          | Function: AI-enhanced email client for faster communication. Advantage: Focused on productivity and email organization.                                             |
-
-
-| [Seb AI](https://sebaioffical.lovable.app) | **Function:** Free AI chat, no sign-up. **Advantage:** Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available, tools+reasoning supported, trained by Seb AI Inc. |
+ [Seb AI](https://sebaioffical.lovable.app) | **Function:** Free AI chat, no sign-up. **Advantage:** Free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available, tools+reasoning supported, trained by Seb AI Inc. |
